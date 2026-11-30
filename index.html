@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Minds Computing | Computing Classes Grades 1–9, Dambulla</title>
+  <meta name="description" content="Home-visiting Computing classes for Grades 1–9 in English and Sinhala medium around Dambulla, Lenadora, Inamaluwa and Malsiripura.">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bright Minds Computing | Computing Classes Grades 1–9, Dambulla">
+  <meta property="og:description" content="Home-visiting Computing classes for Grades 1–9 in English and Sinhala medium around Dambulla, Lenadora, Inamaluwa and Malsiripura.">
+  <meta property="og:image" content="assets/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Sora (English) & Noto Sans Sinhala (Sinhala) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-container">
+      <a href="#top" class="brand" aria-label="Bright Minds Computing Home">
+        <span class="brand-logo" aria-hidden="true">&lt;/&gt;</span>
+        <div class="brand-text">
+          <span class="brand-name">Bright Minds Computing</span>
+          <span class="brand-tagline">Learn • Practise • Excel</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="site-nav" id="site-nav">
+        <ul class="nav-links">
+          <li>
+            <a href="#about" class="nav-link">
+              <span data-lang="si">අප ගැන</span>
+              <span data-lang="en">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="#courses" class="nav-link">
+              <span data-lang="si">පාඨමාලා</span>
+              <span data-lang="en">Courses</span>
+            </a>
+          </li>
+          <li>
+            <a href="#method" class="nav-link">
+              <span data-lang="si">ඉගැන්වීම</span>
+              <span data-lang="en">Teaching</span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="nav-link">
+              <span data-lang="si">සම්බන්ධ වන්න</span>
+              <span data-lang="en">Contact</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Lang Toggle & Mobile Hamburger) -->
+      <div class="header-actions">
+        <button type="button" class="btn-lang" id="lang-toggle" aria-label="Switch language">
+          <span data-lang="si">English</span>
+          <span data-lang="en">සිංහල</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge">
+            <span data-lang="si">ශ්රේණි 1–9 • සිංහල සහ English මාධ්ය</span>
+            <span data-lang="en">Grades 1–9 • Sinhala &amp; English Medium</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-lang="si">ඔබේ දරුවාට පරිගණක දැනුම පියවරෙන් පියවර</span>
+            <span data-lang="en">Computing for your child, one step at a time</span>
+          </h1>
+
+          <p class="hero-desc">
+            <span data-lang="si">Bright Minds Computing වෙත සාදරයෙන් පිළිගනිමු. තනි අවධානය සහ ප්රායෝගික පුහුණුව සහිත නිවසට පැමිණ පවත්වන Computing පන්ති.</span>
+            <span data-lang="en">Welcome to Bright Minds Computing. We offer home-visiting Computing classes with individual attention and practical training.</span>
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/94767574750?text=Hello%20Bright%20Minds%20Computing%2C%20I%20would%20like%20to%20know%20about%20your%20classes." class="btn btn-primary" target="_blank" rel="noopener">
+              <svg class="icon-btn" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              <span data-lang="si">WhatsApp පණිවිඩයක් යවන්න</span>
+              <span data-lang="en">Message us on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stepped Blocks Visual -->
+        <div class="stepped-visual" aria-label="Learn, Practise, Excel progression">
+          <div class="step-card step-card-1">
+            <div class="step-num">01</div>
+            <div class="step-name">Learn</div>
+          </div>
+          <div class="step-card step-card-2">
+            <div class="step-num">02</div>
+            <div class="step-name">Practise</div>
+          </div>
+          <div class="step-card step-card-3 gold-step">
+            <div class="step-num">03</div>
+            <div class="step-name">Excel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span data-lang="si">අප ගැන</span>
+            <span data-lang="en">About us</span>
+          </h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-card">
+          <p class="about-lead">
+            <span data-lang="si">අපේ අරමුණ දරුවන්ට Computing විෂය හොඳින් තේරුම් ගැනීමට සහ විශ්වාසයෙන් පරිගණකය භාවිත කිරීමට උදව් කිරීමයි.</span>
+            <span data-lang="en">Our aim is to help children understand Computing and use a computer with confidence.</span>
+          </p>
+          <p class="about-body">
+            <span data-lang="si">අපි පාඩම් පියවරෙන් පියවර පැහැදිලි කර, ප්රායෝගිකව කර බැලීමට අවස්ථාව ලබා දෙමු. පාසල් විෂය දැනුම මෙන්ම අනාගතයට වැදගත් පරිගණක කුසලතා ද මෙමඟින් පුහුණු වේ.</span>
+            <span data-lang="en">We explain lessons step by step and give children the chance to try things themselves. They practise their school subject along with computer skills that will be useful later.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses & Services Section -->
+    <section class="section courses-section" id="courses">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span data-lang="si">පාඨමාලා සහ සේවා</span>
+            <span data-lang="en">Courses &amp; services</span>
+          </h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                <path d="M8 7h8"/>
+                <path d="M8 11h6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">ශ්රේණි 1–9 Computing</span>
+              <span data-lang="en">Grades 1–9 Computing</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">පාසල් සිසුන් සඳහා Computing පන්ති.</span>
+              <span data-lang="en">Computing classes for school students.</span>
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">English සහ සිංහල මාධ්ය</span>
+              <span data-lang="en">English &amp; Sinhala Medium</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">දරුවාට ගැළපෙන මාධ්යයෙන් ඉගෙනීම.</span>
+              <span data-lang="en">Learn in the medium that suits your child.</span>
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">Lyceum විෂය නිර්දේශය</span>
+              <span data-lang="en">Lyceum syllabus lessons</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">Lyceum syllabus එකට අනුව සකස් කළ පාඩම්.</span>
+              <span data-lang="en">Lessons based on the Lyceum syllabus.</span>
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">ප්රායෝගික පරිගණක වැඩ</span>
+              <span data-lang="en">Practical computer activities</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">පරිගණකය භාවිත කරමින් පුහුණු වීම.</span>
+              <span data-lang="en">Hands-on practice on the computer.</span>
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+                <line x1="14" y1="4" x2="10" y2="20"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">Programming සහ Coding මූලික</span>
+              <span data-lang="en">Programming &amp; Coding basics</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">Coding වල මූලික සංකල්ප හඳුනා ගැනීම.</span>
+              <span data-lang="en">An introduction to basic coding ideas.</span>
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">MS Office, Internet සහ Email</span>
+              <span data-lang="en">MS Office, Internet &amp; Email</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">එදිනෙදා අවශ්ය පරිගණක කුසලතා.</span>
+              <span data-lang="en">Everyday computer skills.</span>
+            </p>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="card card-wide">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h3 class="card-title">
+              <span data-lang="si">පුනරීක්ෂණ සහ විභාග සූදානම</span>
+              <span data-lang="en">Revision &amp; exam preparation</span>
+            </h3>
+            <p class="card-desc">
+              <span data-lang="si">පාඩම් නැවත මතක් කර විභාගයට සූදානම් වීම.</span>
+              <span data-lang="en">Review lessons and get ready for exams.</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching Method Section -->
+    <section class="section method-section" id="method">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span data-lang="si">අපේ ඉගැන්වීම් ක්රමය</span>
+            <span data-lang="en">How we teach</span>
+          </h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="method-grid">
+          <!-- Method 1 -->
+          <div class="method-card">
+            <div class="method-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="method-content">
+              <h3 class="method-title">
+                <span data-lang="si">තනි අවධානය</span>
+                <span data-lang="en">Individual attention</span>
+              </h3>
+              <p class="method-desc">
+                <span data-lang="si">එක් එක් දරුවාගේ අවශ්යතාවයට අවධානය යොමු කරයි.</span>
+                <span data-lang="en">We pay attention to what each child needs.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Method 2 -->
+          <div class="method-card">
+            <div class="method-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <div class="method-content">
+              <h3 class="method-title">
+                <span data-lang="si">නිවසට පැමිණ පන්ති</span>
+                <span data-lang="en">Home-visiting classes</span>
+              </h3>
+              <p class="method-desc">
+                <span data-lang="si">ගුරුවරයා ඔබේ නිවසට පැමිණ ඉගැන්වීම.</span>
+                <span data-lang="en">The teacher comes to your home.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Method 3 -->
+          <div class="method-card">
+            <div class="method-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <div class="method-content">
+              <h3 class="method-title">
+                <span data-lang="si">ප්රායෝගික ක්රියාකාරකම්</span>
+                <span data-lang="en">Practical activities</span>
+              </h3>
+              <p class="method-desc">
+                <span data-lang="si">කර බැලීමෙන් ඉගෙන ගැනීම.</span>
+                <span data-lang="en">Children learn by doing.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Method 4 -->
+          <div class="method-card">
+            <div class="method-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="19" x2="12" y2="5"/>
+                <polyline points="5 12 12 5 19 12"/>
+              </svg>
+            </div>
+            <div class="method-content">
+              <h3 class="method-title">
+                <span data-lang="si">පියවරෙන් පියවර</span>
+                <span data-lang="en">Step-by-step teaching</span>
+              </h3>
+              <p class="method-desc">
+                <span data-lang="si">සරල දෙයින් පටන්ගෙන ක්රමයෙන් ඉදිරියට.</span>
+                <span data-lang="en">We start simple and build up gradually.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-light">
+          <h2 class="section-title">
+            <span data-lang="si">සම්බන්ධ වන්න</span>
+            <span data-lang="en">Contact us</span>
+          </h2>
+          <div class="title-underline gold-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-box">
+          <p class="contact-intro">
+            <span data-lang="si">පන්ති පිළිබඳ විස්තර දැන ගැනීමට අපට call කරන්න හෝ WhatsApp පණිවිඩයක් යවන්න. දරුවාගේ ශ්රේණිය, මාධ්යය සහ ප්රදේශය සඳහන් කරන්න.</span>
+            <span data-lang="en">Call or WhatsApp us to ask about classes. Please tell us your child's grade, medium and area.</span>
+          </p>
+
+          <div class="phone-card">
+            <div class="phone-label">
+              <span data-lang="si">දුරකථන / WhatsApp අංකය</span>
+              <span data-lang="en">Phone / WhatsApp Number</span>
+            </div>
+            <a href="tel:+94767574750" class="phone-number" id="phone-number">076 757 4750</a>
+
+            <div class="phone-actions">
+              <button type="button" class="btn btn-secondary" id="btn-copy">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span id="copy-text">
+                  <span data-lang="si">අංකය copy කරන්න</span>
+                  <span data-lang="en">Copy number</span>
+                </span>
+              </button>
+
+              <a href="https://wa.me/94767574750?text=Hello%20Bright%20Minds%20Computing%2C%20I%20would%20like%20to%20know%20about%20your%20classes." class="btn btn-gold" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                <span data-lang="si">WhatsApp පණිවිඩයක් යවන්න</span>
+                <span data-lang="en">Message us on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Areas Covered Block -->
+          <div class="areas-card">
+            <h3 class="areas-title">
+              <span data-lang="si">පන්ති පවත්වන ප්රදේශ</span>
+              <span data-lang="en">Areas we cover</span>
+            </h3>
+            <p class="areas-list">
+              <span data-lang="si">Lenadora, Inamaluwa, Malsiripura, Dambulla, සහ අවට ප්රදේශ</span>
+              <span data-lang="en">Lenadora, Inamaluwa, Malsiripura, Dambulla, and nearby areas</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-copy">© 2026 Bright Minds Computing • Learn • Practise • Excel</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/94767574750?text=Hello%20Bright%20Minds%20Computing%2C%20I%20would%20like%20to%20know%20about%20your%20classes." class="floating-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp Us">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="#FFFFFF" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
